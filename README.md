@@ -18,6 +18,9 @@ değiştirmek istediklerinizi açıp **Uygula**'ya basarsınız.
 
 Ayrıca: Windows etkinleştirme (kendi anahtarınızla), KB gizleme, durum kontrolü.
 
+<img width="702" height="449" alt="araclar" src="https://github.com/user-attachments/assets/6d47d1de-8f2e-4363-b744-5083937cdd72" />
+
+
 ## İndirme
 
 En son sürümü **[Releases](https://github.com/Alistr10/WindowsAraclari/releases)** sayfasından
