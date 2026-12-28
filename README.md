@@ -19,8 +19,6 @@ değiştirmek istediklerinizi açıp **Uygula**'ya basarsınız.
 Ayrıca: Windows etkinleştirme (kendi anahtarınızla), KB gizleme, durum kontrolü.
 
 <img width="702" height="449" alt="araclar" src="https://github.com/user-attachments/assets/6d47d1de-8f2e-4363-b744-5083937cdd72" />
-
-**Uygulamalar** — Edge/OneDrive izni, Mağaza Uygulama Yöneticisi (115 programlık Program Keşfet), Reg Denetle (.reg dosyası denetleyici), Office kur, .NET 3.5, Store kur
   
 ## İndirme
 
