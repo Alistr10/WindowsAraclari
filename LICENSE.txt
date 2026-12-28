@@ -1,0 +1,36 @@
+Windows Araçları ve Reg Denetle
+© 2026 @byAlinka - Tüm hakları saklıdır.
+https://github.com/Alistr10/WindowsAraclari
+
+KULLANIM KOŞULLARI
+
+1. Bu programları kişisel olarak ücretsiz indirip kullanabilirsiniz.
+2. Programları değiştirmeden, bu dosya ve @byAlinka imzasıyla birlikte
+   ücretsiz paylaşabilirsiniz. Lütfen yukarıdaki GitHub adresini verin.
+3. Yazılı izin almadan:
+   - @byAlinka imzasını, adını ya da telif yazısını silemez, değiştiremezsiniz,
+   - programları kendi adınızla ya da başka bir adla yayınlayamazsınız,
+   - değiştirilmiş sürümlerini dağıtamazsınız,
+   - ücret karşılığı satamazsınız.
+4. İzin istemek için yukarıdaki GitHub sayfasından "Issues" bölümüne yazın.
+
+BU KOŞULLARIN DIŞINDA KALANLAR
+Mağaza Uygulama Yöneticisi'nin (Microsoft Store App Manager) temeli başka bir
+geliştiriciye aittir ve onun izniyle kullanılır. Microsoft Office Dağıtım Aracı,
+winget ve diğer üçüncü taraf bileşenler kendi sahiplerinin koşullarına bağlıdır.
+Microsoft, Windows ve Office, Microsoft'un ticari markalarıdır. Bu programların
+Microsoft ile bir ilgisi yoktur.
+
+SORUMLULUK
+Programlar olduğu gibi sunulur; hiçbir garanti verilmez. Kullanımdan doğabilecek
+zararlardan, yasaların izin verdiği ölçüde, hazırlayan sorumlu değildir.
+Önemli değişikliklerden önce yedek alın.
+
+------------------------------------------------------------------------
+SUMMARY (EN)
+© 2026 @byAlinka. All rights reserved. Free for personal use. You may share
+unmodified copies free of charge with this file and the @byAlinka signature
+intact. Without written permission you may not remove or change the signature,
+publish the programs under another name, distribute modified versions or sell
+them. Third-party components remain subject to their owners' terms.
+Provided "as is", without warranty of any kind.
