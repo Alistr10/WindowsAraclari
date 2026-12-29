@@ -11,7 +11,7 @@ değiştirmek istediklerinizi açıp **Uygula**'ya basarsınız.
 - **Güvenlik** — Defender, SmartScreen, Güvenlik Merkezi hizmeti, UAC, Çekirdek Yalıtımı (VBS)
 - **Ağ ve paylaşım** — ev/iş ağı + dosya/yazıcı paylaşımı, ağ paylaşımı uyumluluğu (0x80070035)
 - **Oyun** — Xbox oyun hizmetleri onarımı, Xbox Game Bar
-- **Uygulamalar** — Edge/OneDrive izni, Mağaza Uygulama Yöneticisi (115 programlık Program Keşfet), Reg Denetle (.reg dosyası denetleyici), Office kur, .NET 3.5, Store kur
+- **Uygulamalar** — Edge/OneDrive izni, Mağaza Uygulama Yöneticisi (115 programlık Program Keşfet), [Reg Checker](https://github.com/Alistr10/RegChecker) (.reg dosyası denetleyici, TR/EN), Office kur, .NET 3.5, Store kur
 - **Sistem ve görünüm** — sesli yazma, uyku, sayfa dosyası, klasör görünümü, simge paketi
 - **Sağ tık menüsü** — klasik menü, sahipliği al, yönetici PowerShell/CMD, bakım, göster/gizle
 - **Sürücüler ve güncelleme** — sürücü yedekle/geri yükle, Windows Update
