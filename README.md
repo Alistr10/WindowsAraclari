@@ -4,6 +4,8 @@ ISO Edit Maker'ın kurulum sonrası **ayar ve bakım aracı**. Windows kuruldukt
 değiştirilebilen ayarları tek pencerede toplar — her kartta ayarın şu anki durumu yazar;
 değiştirmek istediklerinizi açıp **Uygula**'ya basarsınız.
 
+🎬 **[Tanıtım videosunu izle (73 saniye)](https://vimeo.com/1258498082)**
+
 ## Ne işe yarar?
 
 - **Güvenlik** — Defender, SmartScreen, Güvenlik Merkezi hizmeti, UAC, Çekirdek Yalıtımı (VBS)
