@@ -1,2 +1,2 @@
-3.9.49
+3.9.50
 https://github.com/Alistr10/WindowsAraclari/releases
